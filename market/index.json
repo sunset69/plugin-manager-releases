@@ -1,4 +1,7 @@
 {
+  "format": 1,
+  "generator": "plugin-manager",
+  "updatedAt": "2026-12-05T02:53:37.885Z",
   "plugins": [
     {
       "id": "com.demo.calculator",
@@ -7,9 +10,10 @@
       "description": "一个简单的四则运算计算器",
       "author": "demo",
       "permissions": [],
-      "size": 1346,
-      "sha256": "a76489de3926738886d92a21eb3066324ab5db26d00140199367956012dadf1e",
-      "downloadUrl": "plugins/com.demo.calculator.zip"
+      "size": 4900,
+      "sha256": "6a24952492308755000a96df66ea622887862610532b686d939e0846dd35d174",
+      "downloadUrl": "plugins/com.demo.calculator.zip",
+      "icon": "icons/com.demo.calculator.png"
     },
     {
       "id": "com.demo.notes",
@@ -20,9 +24,10 @@
       "permissions": [
         "storage"
       ],
-      "size": 1421,
-      "sha256": "f03096c1a31ec08f5e45616d0391113de7c6ac2ad405b8b1d9e6ca27d2169253",
-      "downloadUrl": "plugins/com.demo.notes.zip"
+      "size": 4632,
+      "sha256": "d9b7ef23e7643be1743e09cde21581d24730e9feaf5bffbfbd0a68b777edcc8b",
+      "downloadUrl": "plugins/com.demo.notes.zip",
+      "icon": "icons/com.demo.notes.png"
     },
     {
       "id": "com.demo.device",
@@ -41,9 +46,10 @@
         "camera",
         "biometric"
       ],
-      "size": 2514,
-      "sha256": "f727c5754ffd512beb33fb372cbd6787936503b04275f01ed19ed0a1ea2ba311",
-      "downloadUrl": "plugins/com.demo.device.zip"
+      "size": 6174,
+      "sha256": "e6102e1619960e9f9667b29ce02ab74f7314a4f0148a1c0877e75b94217aadfe",
+      "downloadUrl": "plugins/com.demo.device.zip",
+      "icon": "icons/com.demo.device.png"
     },
     {
       "id": "com.demo.quickcapture",
@@ -56,9 +62,10 @@
         "camera",
         "notification"
       ],
-      "size": 2171,
-      "sha256": "f381beea4b3c55f3e0a9311e0f0b4db047a8ceb7f3fad93f7c2c2f897064ef67",
-      "downloadUrl": "plugins/com.demo.quickcapture.zip"
+      "size": 5940,
+      "sha256": "8735a7430b6ba8b0be809bf2af20267704cbe56c3c49a3f07b14ac855ddcf74b",
+      "downloadUrl": "plugins/com.demo.quickcapture.zip",
+      "icon": "icons/com.demo.quickcapture.png"
     },
     {
       "id": "com.demo.mathpractice",
@@ -69,9 +76,10 @@
       "permissions": [
         "storage"
       ],
-      "size": 8377,
-      "sha256": "296d2bcbf69477a681628396184ccee91a8045d9ae2e8dcac0b1e9a329894a88",
-      "downloadUrl": "plugins/com.demo.mathpractice.zip"
+      "size": 11757,
+      "sha256": "c62ccbeba1a79321e0e38e1fbfde2a7b173bd45ddcca308fca0c262322b505a2",
+      "downloadUrl": "plugins/com.demo.mathpractice.zip",
+      "icon": "icons/com.demo.mathpractice.png"
     },
     {
       "id": "com.demo.aipluginbuilder",
@@ -86,9 +94,10 @@
         "pluginBuild",
         "exportFile"
       ],
-      "size": 41771,
-      "sha256": "83c5b5d6122e71715c90aa09e7db6b74b0a07196a11b083ab2342545b4c6b675",
-      "downloadUrl": "plugins/com.demo.aipluginbuilder.zip"
+      "size": 45060,
+      "sha256": "4504d196c9d63045c733ceb7bea706121f27e7a5e3f38aa4cebd44f85518bb38",
+      "downloadUrl": "plugins/com.demo.aipluginbuilder.zip",
+      "icon": "icons/com.demo.aipluginbuilder.png"
     },
     {
       "id": "com.demo.fileviewer",
@@ -100,12 +109,24 @@
         "filePreview",
         "storage"
       ],
-      "size": 12488,
-      "sha256": "13d7ce9c76aa9a8edb1651ad91fa2094a9f6242d743e71dd1a038ff02a646fb9",
-      "downloadUrl": "plugins/com.demo.fileviewer.zip"
+      "size": 15947,
+      "sha256": "5a388546e9ad93f133202440cc69fed7055e09ffc4671a96d01e9ec8ca058d82",
+      "downloadUrl": "plugins/com.demo.fileviewer.zip",
+      "icon": "icons/com.demo.fileviewer.png"
+    },
+    {
+      "id": "com.demo.prismleap",
+      "name": "棱跃",
+      "version": "1.0.0",
+      "description": "横版跳跃闯关：左右移动、短按小跳长按高跳、踩敌、收集棱晶、三关难度曲线与本地进度保存",
+      "author": "demo",
+      "permissions": [
+        "storage"
+      ],
+      "size": 15333,
+      "sha256": "8c4b0a7b44061794f1b56db6b8291a3df51b6faadb2f590ffb50f921d7c5efc5",
+      "downloadUrl": "plugins/com.demo.prismleap.zip",
+      "icon": "icons/com.demo.prismleap.png"
     }
-  ],
-  "format": 1,
-  "generator": "plugin-manager",
-  "updatedAt": "2026-11-13T08:51:01.314Z"
+  ]
 }
