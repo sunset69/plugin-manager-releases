@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.3.4",
-  "size": 16790911,
-  "sha256": "82f83a4391293012de9f01bf08f3bbff242e928fa8fcb6c7485fcd4a15e42b8c",
-  "downloadUrl": "https://github.com/sunset69/plugin-manager-releases/releases/download/v1.3.4/PluginManager-release-arm64.apk",
-  "notes": "修复插件无法更新：市场索引同时对比 jsDelivr / Statically / GitHub raw / ghproxy 等 6 条线路取最新一份，下载插件包按 size 与 sha256 校验并自动换线路重试，详情页新增市场索引来源与刷新按钮；App 自身检查更新也改为多线路取最高 versionCode，安装包下载增加镜像兜底。建议升级到该版本，文件预览插件市场版本仍为 1.1.0。",
+  "versionCode": 14,
+  "versionName": "1.3.5",
+  "size": 16754146,
+  "sha256": "2a1905db8266e1c59e00adab81f0f750335f86c5a51a7a1735b4ad470d6f9f7f",
+  "downloadUrl": "https://github.com/sunset69/plugin-manager-releases/releases/download/v1.3.5/PluginManager-release-arm64.apk",
+  "notes": "新增应用自适应图标：矢量前景 + 纯色背景（#1350C8），并支持 Android 13 主题图标单色层，各分辨率 mipmap 与圆形图标全部重绘；8 个插件（计算器、笔记、原生能力演示、通知栏快捷拍照、运算练习、AI 造插件、文件预览、棱跃）换用统一风格新图标，并写入插件包 assets/icon.png；市场索引新增 icons/ 目录与 icon 字段，插件包重新打包并同步 size/sha256，棱跃 1.0.0 首次进入市场。功能逻辑与 1.3.4 一致，建议升级。",
   "minSdk": 23,
-  "publishedAt": "2026-11-13"
+  "publishedAt": "2026-12-05"
 }
